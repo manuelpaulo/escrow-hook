@@ -1,0 +1,21 @@
+{
+  "name": "escrow-hook",
+  "version": "0.1.0",
+  "description": "Indirect prompt injection guard for Claude Code: once the agent has read untrusted content (web, MCP, downloaded issues, mail), network calls, emails, pushes and writes outside the project may only target what you named; anything else asks you first. Adapts the clean-state authorization of arXiv:2612.15274.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/escrow-hook",
+  "repository": "https://github.com/manuelpaulo/escrow-hook",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "prompt-injection",
+    "security",
+    "ai-safety",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

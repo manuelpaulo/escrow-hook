@@ -1,0 +1,7 @@
+{
+  "description": "escrow-hook: after untrusted reads, side-effecting calls may only target what the user asked for (arXiv:2612.15274)",
+  "hooks": {
+    "PostToolUse": [ { "matcher": "WebFetch|WebSearch|Read|mcp__.*", "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/escrow.py\"", "timeout": 10 } ] } ],
+    "PreToolUse": [ { "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit|mcp__.*", "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/escrow.py\"", "timeout": 10 } ] } ]
+  }
+}

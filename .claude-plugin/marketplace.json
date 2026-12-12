@@ -1,0 +1,14 @@
+{
+  "name": "escrow-hook",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Clean-state target checks against indirect prompt injection (arXiv:2612.15274).",
+  "plugins": [
+    {
+      "name": "escrow-hook",
+      "source": "./",
+      "description": "Hold side-effecting calls to targets you never named."
+    }
+  ]
+}

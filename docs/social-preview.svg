@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="DejaVu Sans, sans-serif">
+<rect width="1280" height="640" fill="#0d1117"/><rect width="1280" height="8" fill="#a5d6ff"/>
+<text x="90" y="196" font-size="72" font-weight="bold" fill="#e6edf3">escrow-hook</text><text x="90" y="272" font-size="36" fill="#9aa7b8">Your agent read a web page.</text><text x="90" y="318" font-size="36" fill="#9aa7b8">Now it wants to curl a host</text><text x="90" y="364" font-size="36" fill="#9aa7b8">you never mentioned. Ask first.</text>
+<rect x="90" y="410" width="900" height="64" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="114" y="452" font-size="26" font-family="DejaVu Sans Mono, monospace" fill="#a5d6ff">&gt; /plugin install escrow-hook@escrow-hook</text>
+<text x="90" y="551" font-size="22" fill="#6e7681">arXiv:2612.15274 · clean-state authorization</text>
+<text x="1110" y="300" font-size="140" font-weight="bold" fill="#a5d6ff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">⚠</text></svg>
